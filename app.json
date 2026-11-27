@@ -37,6 +37,17 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "ca9c064b-3ee2-40aa-b745-8ab573f0d603"
+      }
+    },
+    "owner": "kaunghtetlin3113s-team"
   }
 }
